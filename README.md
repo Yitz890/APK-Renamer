@@ -28,7 +28,7 @@ A lightweight, standalone Python desktop GUI tool that mimics the core package-c
 
 1. **Clone or download the repository:**
    ```bash
-   git clone https://github.com/your-username/apk-package-renamer.git
+   git clone https://github.com/Yitz890/APK-Renamer.git
    cd apk-package-renamer
    ```
 
